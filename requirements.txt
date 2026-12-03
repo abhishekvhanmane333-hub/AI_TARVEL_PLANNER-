@@ -1,0 +1,10 @@
+
+streamlit
+requests
+python-dotenv
+groq
+pandas
+pydeck
+reportlab
+folium
+streamlit-folium
